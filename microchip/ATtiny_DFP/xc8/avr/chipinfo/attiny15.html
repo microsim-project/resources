@@ -1,0 +1,145 @@
+<!-- Version 2.20 -->
+<!-- Generated 23/02/2026 GMT -->
+
+<!--
+ Copyright (c) 2026 Microchip Technology Inc. and its subsidiaries.
+ 
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+ 
+   http://www.apache.org/licenses/LICENSE-2.0
+ 
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+-->
+
+<HTML>
+<HEAD>
+<TITLE>Microchip MPLAB XC8 C Compiler: ATTINY15 Support Information</TITLE>
+</HEAD>
+<BODY>
+<h2>ATTINY15 Support Information</h2>
+<h3>XC8-CC #pragma config Usage</h3>
+<table bgcolor="lightgray" width="100%" cellpadding="10">
+<tbody>
+<th colspan="1">
+<div align="left"><tt>#pragma config &lt;setting&gt;=&lt;named value&gt;</tt></div>
+</th>
+<tr bgcolor="white">
+<td>For example:<br/><code>// Clock Select : Slowly rising power<br/>// External reset function of PB5 disabled : CLEAR<br/>// Serial program downloading (SPI) enabled : SET<br/>// Brown-out detection enabled : CLEAR<br/>// Brown-out Detection Level : Brown-out detection at VCC=4.0 V<br/>#pragma config CKSEL = CKSEL_SLOWPWR, RSTDISBL = CLEAR, SPIEN = SET, BODEN = CLEAR, BODLEVEL = BODLEVEL_4V0</code></td>
+</tr>
+</tbody></table>
+<table bgcolor="lightgray" width="100%" cellpadding="10">
+<tbody>
+<th colspan="1">
+<div align="left"><tt>#pragma config &lt;setting&gt;=&lt;literal constant&gt;</tt></div>
+</th>
+<tr bgcolor="white">
+<td>For example:<br/><code>// Clock Select : Slowly rising power<br/>// External reset function of PB5 disabled : CLEAR<br/>// Serial program downloading (SPI) enabled : SET<br/>// Brown-out detection enabled : CLEAR<br/>// Brown-out Detection Level : Brown-out detection at VCC=4.0 V<br/>#pragma config CKSEL = 0x0, RSTDISBL = 0x1, SPIEN = 0x0, BODEN = 0x1, BODLEVEL = 0x0</code></td>
+</tr>
+</tbody></table>
+<br/>
+<h3>Configuration Registers & Settings</h3>
+<table bgcolor="lightgray" width="100%" cellpadding="2">
+<tbody>
+<th colspan="2">
+<div align="left">Register: LOW</div>
+</th>
+<tr bgcolor="white">
+<td width="20%"><b><tt>CKSEL</tt></b></td>
+<td><b>Clock Select</b></td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><tt>CKSEL_VQUICKPWR</tt></td>
+<td>Very quickly rising power</td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><tt>CKSEL_QUICKPWR</tt></td>
+<td>Quickly rising power</td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><tt>CKSEL_SLOWPWR</tt></td>
+<td>Slowly rising power</td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><tt>CKSEL_SLOWPWR</tt></td>
+<td>Slowly rising power</td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><b><tt>RSTDISBL</tt></b></td>
+<td><b>External reset function of PB5 disabled</b></td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><tt>SET</tt></td>
+<td></td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><tt>CLEAR</tt></td>
+<td></td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><b><tt>SPIEN</tt></b></td>
+<td><b>Serial program downloading (SPI) enabled</b></td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><tt>SET</tt></td>
+<td></td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><tt>CLEAR</tt></td>
+<td></td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><b><tt>BODEN</tt></b></td>
+<td><b>Brown-out detection enabled</b></td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><tt>SET</tt></td>
+<td></td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><tt>CLEAR</tt></td>
+<td></td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><b><tt>BODLEVEL</tt></b></td>
+<td><b>Brown-out Detection Level</b></td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><tt>BODLEVEL_2V7</tt></td>
+<td>Brown-out detection at VCC=2.7 V</td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><tt>BODLEVEL_4V0</tt></td>
+<td>Brown-out detection at VCC=4.0 V</td>
+</tr>
+</tbody></table>
+<table bgcolor="lightgray" width="100%" cellpadding="2">
+<tbody>
+<th colspan="2">
+<div align="left">Register: LOCKBIT</div>
+</th>
+<tr bgcolor="white">
+<td width="20%"><b><tt>LB</tt></b></td>
+<td><b>Memory Lock</b></td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><tt>LB_PROG_VER_DISABLED</tt></td>
+<td>Further programming and verification disabled</td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><tt>LB_PROG_DISABLED</tt></td>
+<td>Further programming disabled</td>
+</tr>
+<tr bgcolor="white">
+<td width="20%"><tt>LB_NO_LOCK</tt></td>
+<td>No memory lock features enabled</td>
+</tr>
+</tbody></table>
+<br/>
+</BODY>
+</HTML>
